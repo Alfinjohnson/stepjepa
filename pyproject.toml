@@ -1,0 +1,9 @@
+[project]
+name = "stepjepa-replication"
+version = "0.1.0"
+description = "Small replication of StepJEPA (19M, ProntoQA) from the paper"
+requires-python = ">=3.11"
+dependencies = ["torch>=2.5", "numpy"]
+
+[tool.uv]
+package = false

@@ -1,0 +1,5 @@
+external/
+data/5hop_0shot_random.json
+runs/
+.venv/
+__pycache__/
